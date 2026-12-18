@@ -7,6 +7,7 @@ This project focuses on detecting Denial of Service (DoS) attacks using machine 
 - [Overview](#overview)
 - [Data Acquisition](#data-acquisition)
 - [Contributing](#contributing)
+- [Kaggle Notebook](#kaggle-notebook)
 - [Author](#author)
 
 ## Overview
@@ -22,6 +23,10 @@ The dataset employed in this project comprises various network traffic features 
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback.
+
+## Kaggle Notebook
+
+The whole pipeline runs end to end on Kaggle: [Detecting DoS Traffic in SDN Flow Records: Decision Trees and Random Forests](https://www.kaggle.com/code/elsayedelmandoh/detecting-dos-traffic-in-sdn-flow-records).
 
 ## Author
 
